@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DUAKOSONG TRADE</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  font-family:'Poppins',sans-serif;
+  background:#050b16;
+  background-image:
+    linear-gradient(90deg,rgba(0,255,230,.06) 1px,transparent 1px),
+    linear-gradient(rgba(0,255,230,.06) 1px,transparent 1px),
+    radial-gradient(circle at 30% 20%,rgba(0,255,230,.25),transparent 40%),
+    radial-gradient(circle at 70% 80%,rgba(0,255,230,.18),transparent 45%);
+  background-size:60px 60px,60px 60px,auto,auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+}
+.card{
+  width:90%;
+  max-width:380px;
+  background:rgba(10,20,35,.65);
+  backdrop-filter:blur(12px);
+  border-radius:26px;
+  padding:28px;
+  text-align:center;
+  box-shadow:0 0 60px rgba(0,255,230,.35);
+}
+h1{letter-spacing:2px;margin-bottom:5px}
+.tag{font-size:13px;color:#cfe;margin-bottom:10px}
+.small{font-size:12px;color:#9fe;margin-bottom:14px}
+.counter{font-size:12px;color:#18ffe1;margin:10px 0}
+.btn{
+  display:block;
+  margin:12px 0;
+  padding:14px;
+  border-radius:14px;
+  text-decoration:none;
+  background:linear-gradient(135deg,#18ffe1,#0fb9b1);
+  color:#002d2b;
+  font-weight:600;
+  box-shadow:0 0 18px rgba(24,255,225,.6);
+}
+.btn.alt{
+  background:transparent;
+  color:#18ffe1;
+  border:1px solid #18ffe1;
+  box-shadow:none;
+}
+.hidden{display:none}
+.back{font-size:12px;color:#18ffe1;text-decoration:none;display:block;margin-top:10px}
+footer{font-size:11px;color:#9ad;margin-top:12px}
+</style>
+</head>
+<body>
+
+<div class="card">
+
+<!-- HOME -->
+<div id="home">
+<h1>DUAKOSONG TRADE</h1>
+<div class="tag">XAUUSD ONLY | Gold Specialist</div>
+<div class="small">Semua layanan GRATIS • VIP/VVIP via admin</div>
+
+<a class="btn" onclick="openFREE()">🚀 Join Free Telegram</a>
+<a class="btn" onclick="openVIP()">🎯 VIP / VVIP Signal</a>
+<a class="btn alt" href="https://t.me/doakosong_trade">💬 Chat Admin Telegram</a>
+<a class="btn alt" href="https://wa.me/6282324412773">📱 Chat Admin WhatsApp</a>
+
+<footer>Trading mengandung risiko. Gunakan manajemen risiko dengan bijak.</footer>
+</div>
+
+<!-- FREE PAGE -->
+<div id="free" class="hidden">
+<h1>DUAKOSONG_TRADE</h1>
+<div class="tag">Free Signal Community</div>
+
+<p>Tempat trader berkumpul, belajar, dan mulai membangun konsistensi.<br>
+Cocok untuk pemula hingga intermediate yang ingin trading lebih terarah.</p>
+
+<a class="btn" href="https://t.me/duakosong_trade">🚀 Masuk Grup Free Telegram</a>
+<a class="back" onclick="goHome()">← Kembali</a>
+</div>
+
+<!-- VIP PAGE -->
+<div id="vip" class="hidden">
+<h1>VIP / VVIP DUAKOSONG TRADE</h1>
+<div class="tag">Private Member Area</div>
+
+<div style="text-align:left;color:#cfe;line-height:1.7;margin:12px 0">
+Sinyal prioritas dengan detail analisa lebih lengkap<br>
+Edukasi trading lanjutan yang terstruktur<br>
+Panduan entry dan exit yang jelas<br>
+Penerapan risk management dan money management<br>
+Update market serta berita berdampak tinggi<br>
+Support langsung dari admin<br>
+Ruang diskusi dan tanya jawab antar member
+</div>
+
+<div class="counter">Akses VIP dengan akun broker Vantage</div>
+
+<a class="btn" href="https://www.vantagemarketsea.com/id/open-live-account/?affid=NzI2NjQwNw==" target="_blank">
+🚀 Daftar Broker Vantage & Akses VIP
+</a>
+
+<a class="btn alt" href="https://t.me/doakosong_trade">💬 Chat Admin Telegram</a>
+<a class="btn" href="https://wa.me/6282324412773?text=Halo%20Admin%20DUAKOSONG%20TRADE%2C%20saya%20ingin%20masuk%20VIP%20%2F%20VVIP.%20Mohon%20izinkan%20saya%20bergabung.">📱 Chat Admin WhatsApp</a>
+
+<a class="back" onclick="goHome()">← Kembali</a>
+</div>
+
+</div>
+
+<script>
+function openFREE(){
+  hideAll(); document.getElementById('free').classList.remove('hidden');
+}
+function openVIP(){
+  hideAll(); document.getElementById('vip').classList.remove('hidden');
+}
+function goHome(){
+  hideAll(); document.getElementById('home').classList.remove('hidden');
+}
+function hideAll(){
+  document.getElementById('home').classList.add('hidden');
+  document.getElementById('free').classList.add('hidden');
+  document.getElementById('vip').classList.add('hidden');
+}
+</script>
+
+</body>
+</html>
